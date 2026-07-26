@@ -1,5 +1,5 @@
 {
-  "verzija_skripte": 1,
+  "verzija_skripte": 0,
   "blacklist": [
     { "ip": "...", "port": "..." }
   ]
