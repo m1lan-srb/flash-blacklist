@@ -1,6 +1,6 @@
 {
   "verzija_skripte": 1,
   "blacklist": [
-    { "ip": "...", "port": "..." }
+    { "ip": "94.23.145.137", "port": 7776 }
   ]
 }
