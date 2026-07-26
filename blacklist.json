@@ -1,5 +1,6 @@
 {
+  "verzija_skripte": 1,
   "blacklist": [
-    {"ip": "nema", "port": "40010"}
+    { "ip": "...", "port": "..." }
   ]
 }
