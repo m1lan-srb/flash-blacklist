@@ -1,7 +1,7 @@
 {
   "verzija_skripte": 1,
   "blacklist": [
-    { "ip": "nema", "port": "nema" },
+    { "ip": "5.252.35.13", "port": "7777" },
     { "ip": "nema", "port": "nema" },
     { "ip": "nema", "port": "nema" },
     { "ip": "nema", "port": "nema" },
