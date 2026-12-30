@@ -1,5 +1,6 @@
 {
   "verzija_skripte": 1,
+  "verzija_markerbot": 0,
   "blacklist": [
     { "ip": "5.252.35.13", "port": "7777" },
     { "ip": "51.195.126.178", "port": "7777" },
