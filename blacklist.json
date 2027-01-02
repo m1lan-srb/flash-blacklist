@@ -1,18 +1,14 @@
 {
   "verzija_skripte": 1,
   "verzija_markerbot": 1,
+
+  "komentarčič": {
+    "verzija_skripte": "odnosi se na flash menu i rudar bota",
+    "verzija_markerbot": "odosi se an marker bota logicno"
+  },
+
   "blacklist": [
     { "ip": "5.252.35.13", "port": "7777" },
-    { "ip": "51.195.126.178", "port": "7777" },
-    { "ip": "nema", "port": "nema" },
-    { "ip": "nema", "port": "nema" },
-    { "ip": "nema", "port": "nema" },
-    { "ip": "nema", "port": "nema" },
-    { "ip": "nema", "port": "nema" },
-    { "ip": "nema", "port": "nema" },
-    { "ip": "nema", "port": "nema" },
-    { "ip": "nema", "port": "nema" },
-    { "ip": "nema", "port": "nema" },
-    { "ip": "nema", "port": "nema" }
+    { "ip": "51.195.126.178", "port": "7777" }
   ]
 }
